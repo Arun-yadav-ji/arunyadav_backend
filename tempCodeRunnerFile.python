@@ -1,0 +1,10 @@
+m=[]
+
+movie1=input("enter the your favorit series 1 ")
+movie2=input("enter the your favorit series 2 ")
+movie3=input("enter the your favorit series 3 ")
+
+m.append(movie1)
+m.append(movie2)
+m.append(movie3)
+print(m)
